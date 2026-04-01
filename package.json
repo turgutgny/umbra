@@ -1,0 +1,6 @@
+{
+  "name": "tv-telegram-bridge",
+  "main": "telegram_bridge.js",
+  "scripts": { "start": "node telegram_bridge.js" },
+  "dependencies": { "express": "^4.18.0" }
+}
