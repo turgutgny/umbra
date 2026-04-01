@@ -14,10 +14,10 @@ app.use(express.json());
 app.use(express.text()); // pipe-separated format için
 
 // ─── AYARLAR ───────────────────────────────────────────────
-const BOT_TOKEN  = "BURAYA_BOT_TOKEN";        // @BotFather'dan al
-const CHAT_ID    = "BURAYA_CHAT_ID";          // grup/kanal ID'si
+const BOT_TOKEN  = "7539987258:AAHVfCtWI6h_1yP124Ux2YF4ezvrz825koY";        // @BotFather'dan al
+const CHAT_ID    = "-1002554332696";          // grup/kanal ID'si
 const PORT       = process.env.PORT || 3000;
-const SECRET_KEY = "BURAYA_GIZLI_ANAHTAR";   // güvenlik için
+const SECRET_KEY = "Umbra.!?";   // güvenlik için
 // ────────────────────────────────────────────────────────────
 
 async function sendTelegram(message) {
